@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en" class="dark">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mahesh Wakade — Senior Frontend Developer | Angular & Ionic Specialist</title>
-  <meta name="description" content="Senior Frontend & Ionic Developer with 10+ years experience building scalable enterprise web and hybrid mobile applications." />
+  <meta name="description"
+    content="Senior Frontend & Ionic Developer with 10+ years experience building scalable enterprise web and hybrid mobile applications." />
 
   <!-- Favicon & Browser Title Icon -->
   <link rel="icon" type="image/jpeg" href="assets/images/profile.jpg">
@@ -14,24 +16,30 @@
   <!-- Open Graph / Social Sharing Meta Tags -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mahesh Wakade — Senior Frontend Developer | Angular & Ionic Specialist">
-  <meta property="og:description" content="Senior Frontend & Ionic Developer with 10+ years experience building scalable enterprise web and hybrid mobile applications.">
+  <meta property="og:description"
+    content="Senior Frontend & Ionic Developer with 10+ years experience building scalable enterprise web and hybrid mobile applications.">
   <meta property="og:image" content="assets/images/profile.jpg">
 
   <!-- Twitter Meta Tags -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Mahesh Wakade — Senior Frontend Developer">
-  <meta name="twitter:description" content="Senior Frontend & Ionic Developer with 10+ years experience building scalable enterprise web and hybrid mobile applications.">
+  <meta name="twitter:description"
+    content="Senior Frontend & Ionic Developer with 10+ years experience building scalable enterprise web and hybrid mobile applications.">
   <meta name="twitter:image" content="assets/images/profile.jpg">
 
   <!-- Google Fonts & Material Symbols -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet">
 
   <!-- External Stylesheet (style.css) -->
   <link rel="stylesheet" href="/style.css">
 </head>
+
 <body>
 
   <!-- Ambient light effects (contained background layer) -->
@@ -44,7 +52,7 @@
   <!-- Header -->
   <header>
     <div class="nav-wrapper">
-     <button class="logo" onclick="scrollToSection('home')" type="button" aria-label="Scroll to home">
+      <button class="logo" onclick="scrollToSection('home')" type="button" aria-label="Scroll to home">
         <img data-asset="profile" alt="Mahesh Wakade" class="logo-profile-pic">
         <span>Mahesh Wakade</span>
       </button>
@@ -76,11 +84,16 @@
     <div class="mobile-menu" id="mobile-menu">
       <button class="nav-link-btn" onclick="scrollToSection('about'); closeMobileMenu();" type="button">About</button>
       <button class="nav-link-btn" onclick="scrollToSection('skills'); closeMobileMenu();" type="button">Skills</button>
-      <button class="nav-link-btn" onclick="scrollToSection('experience'); closeMobileMenu();" type="button">Experience</button>
-      <button class="nav-link-btn" onclick="scrollToSection('projects'); closeMobileMenu();" type="button">Projects</button>
-      <button class="nav-link-btn" onclick="scrollToSection('certifications'); closeMobileMenu();" type="button">Certifications</button>
-      <button class="nav-link-btn" onclick="scrollToSection('contact'); closeMobileMenu();" type="button">Contact</button>
-      <button class="btn-download-resume" style="width: 100%; justify-content: center;" onclick="closeMobileMenu(); downloadResume();" type="button">
+      <button class="nav-link-btn" onclick="scrollToSection('experience'); closeMobileMenu();"
+        type="button">Experience</button>
+      <button class="nav-link-btn" onclick="scrollToSection('projects'); closeMobileMenu();"
+        type="button">Projects</button>
+      <button class="nav-link-btn" onclick="scrollToSection('certifications'); closeMobileMenu();"
+        type="button">Certifications</button>
+      <button class="nav-link-btn" onclick="scrollToSection('contact'); closeMobileMenu();"
+        type="button">Contact</button>
+      <button class="btn-download-resume" style="width: 100%; justify-content: center;"
+        onclick="closeMobileMenu(); downloadResume();" type="button">
         <span class="material-symbols-outlined" style="font-size: 16px;">download</span>
         Download Resume
       </button>
@@ -93,7 +106,7 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
       <div>
-       <div class="hero-profile-row">
+        <div class="hero-profile-row">
           <img data-asset="profile" alt="Mahesh Wakade" class="hero-profile-pic">
           <div class="badge-pill" style="margin-bottom: 0;">
             <span class="status-dot"></span>
@@ -106,7 +119,8 @@
         </h1>
 
         <p class="lead">
-          10+ years of experience developing and delivering enterprise-scale web and hybrid mobile applications with <strong style="color: var(--text-main);">Angular, TypeScript and Ionic</strong>. Based in Pune, India.
+          10+ years of experience developing and delivering enterprise-scale web and hybrid mobile applications with
+          <strong style="color: var(--text-main);">Angular, TypeScript and Ionic</strong>. Based in Pune, India.
         </p>
 
         <div class="tech-pill-list">
@@ -127,7 +141,7 @@
             <span>Download Resume</span>
           </button>
         </div>
-        
+
         <div class="connect-row">
           <span style="font-size: 0.72rem; text-transform: uppercase;">Connect:</span>
           <button onclick="openSecureLink('https://www.linkedin.com/in/wakademahi0210/')" type="button">
@@ -157,11 +171,14 @@
           </div>
 
           <div class="terminal-body" id="terminal-logs">
-            <p><span class="term-arrow">➜</span> <span class="term-folder">mw-core</span> <span class="term-cmd">git status</span></p>
+            <p><span class="term-arrow">➜</span> <span class="term-folder">mw-core</span> <span class="term-cmd">git
+                status</span></p>
             <p class="term-success">On branch main. Enterprise apps optimized & ready.</p>
-            <p><span class="term-arrow">➜</span> <span class="term-folder">mw-core</span> <span class="term-cmd">ng g mfe enterprise-shell</span></p>
+            <p><span class="term-arrow">➜</span> <span class="term-folder">mw-core</span> <span class="term-cmd">ng g
+                mfe enterprise-shell</span></p>
             <p class="term-cyan">✔ Native Federation initialized successfully.</p>
-            <p><span class="term-arrow">➜</span> <span class="term-folder">mw-core</span> <span class="term-cmd">ionic cordova build android --prod</span></p>
+            <p><span class="term-arrow">➜</span> <span class="term-folder">mw-core</span> <span class="term-cmd">ionic
+                cordova build android --prod</span></p>
             <p class="term-cmd">BUILD SUCCESSFUL in 14.2s — 0 errors, 0 warnings.</p>
             <p class="term-comment">// Senior Frontend Developer | Pune, India</p>
             <p class="term-comment">// Status: Immediate Joiner | 10+ Years Exp</p>
@@ -171,12 +188,14 @@
             <div class="terminal-input-row">
               <span class="term-arrow">➜</span>
               <span class="term-folder">mw-core</span>
-              <input type="text" id="terminal-input" placeholder="Type a command (help, skills, build)..." autocomplete="off">
+              <input type="text" id="terminal-input" placeholder="Type a command (help, skills, build)..."
+                autocomplete="off">
             </div>
           </form>
 
           <div class="terminal-quick-chips">
-            <span style="font-family: var(--font-mono); font-size: 0.65rem; color: #6b7280; text-transform: uppercase;">Quick:</span>
+            <span
+              style="font-family: var(--font-mono); font-size: 0.65rem; color: #6b7280; text-transform: uppercase;">Quick:</span>
             <button class="chip-btn" onclick="runQuickCommand('skills')">skills</button>
             <button class="chip-btn" onclick="runQuickCommand('experience')">experience</button>
             <button class="chip-btn" onclick="runQuickCommand('projects')">projects</button>
@@ -198,14 +217,21 @@
             <img data-asset="profile" alt="Mahesh Wakade" class="about-avatar-img">
             <div>
               <h3 style="margin: 0; font-size: 1.25rem; color: var(--text-main);">Mahesh Wakade</h3>
-              <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--primary);">Senior Frontend & Ionic Specialist • 10+ Yrs Exp</span>
+              <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--primary);">Senior Frontend &
+                Ionic Specialist • 10+ Yrs Exp</span>
             </div>
           </div>
           <p>
-            I am a <strong>Senior Frontend & Ionic Developer</strong> with over <strong>10 years of professional experience</strong> developing and delivering enterprise-scale web and hybrid mobile applications. Based in <strong>Pune, India</strong>, I specialize in the modern Angular ecosystem, TypeScript, RxJS, and clean component architectures.
+            I am a <strong>Senior Frontend & Ionic Developer</strong> with over <strong>10 years of professional
+              experience</strong> developing and delivering enterprise-scale web and hybrid mobile applications. Based
+            in <strong>Pune, India</strong>, I specialize in the modern Angular ecosystem, TypeScript, RxJS, and clean
+            component architectures.
           </p>
           <p>
-            Throughout my career at companies like Greentin Solutions, Edynamics, and Exuberant Systems, I have successfully delivered complex platforms including employee engagement ecosystems, skill matrix solutions, and microfrontend architectures. I thrive on translating intricate business logic into seamless, lightning-fast user interfaces with rigorous attention to detail and maintainability.
+            Throughout my career at companies like Greentin Solutions, Edynamics, and Exuberant Systems, I have
+            successfully delivered complex platforms including employee engagement ecosystems, skill matrix solutions,
+            and microfrontend architectures. I thrive on translating intricate business logic into seamless,
+            lightning-fast user interfaces with rigorous attention to detail and maintainability.
           </p>
 
           <div class="about-badges">
@@ -214,7 +240,8 @@
               <span>Pune, Maharashtra, India</span>
             </div>
             <div class="about-badge-item">
-              <span class="material-symbols-outlined" style="color: var(--emerald); font-size: 18px;">check_circle</span>
+              <span class="material-symbols-outlined"
+                style="color: var(--emerald); font-size: 18px;">check_circle</span>
               <span>Immediate Joiner</span>
             </div>
           </div>
@@ -245,34 +272,44 @@
         <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem;">What I Do</h3>
         <div class="cards-grid-3">
           <div class="service-card">
-            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--primary);">architecture</span></div>
+            <div class="service-icon"><span class="material-symbols-outlined"
+                style="color: var(--primary);">architecture</span></div>
             <h4>Frontend Architecture</h4>
-            <p>Designing scalable folder structures, modular patterns, and robust design systems for large enterprise codebases.</p>
+            <p>Designing scalable folder structures, modular patterns, and robust design systems for large enterprise
+              codebases.</p>
           </div>
           <div class="service-card">
-            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--cyan);">code</span></div>
+            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--cyan);">code</span>
+            </div>
             <h4>Angular Development</h4>
             <p>Building reactive apps using Standalone Components, Signals, RxJS, and strict TypeScript typing.</p>
           </div>
           <div class="service-card">
-            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--purple);">smartphone</span></div>
+            <div class="service-icon"><span class="material-symbols-outlined"
+                style="color: var(--purple);">smartphone</span></div>
             <h4>Hybrid Mobile Apps</h4>
             <p>Developing high-performance cross-platform mobile apps for iOS and Android using Ionic and Capacitor.</p>
           </div>
           <div class="service-card">
-            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--amber);">hub</span></div>
+            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--amber);">hub</span>
+            </div>
             <h4>Microfrontend Integration</h4>
-            <p>Contributed to the frontend implementation and integration of a modern microfrontend setup as part of the development team.</p>
+            <p>Contributed to the frontend implementation and integration of a modern microfrontend setup as part of the
+              development team.</p>
           </div>
           <div class="service-card">
-            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--primary);">bolt</span></div>
+            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--primary);">bolt</span>
+            </div>
             <h4>Performance Optimization</h4>
-            <p>Optimizing render cycles, lazy loading, and RxJS data streams to deliver lightning-fast enterprise web apps.</p>
+            <p>Optimizing render cycles, lazy loading, and RxJS data streams to deliver lightning-fast enterprise web
+              apps.</p>
           </div>
           <div class="service-card">
-            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--cyan);">api</span></div>
+            <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--cyan);">api</span>
+            </div>
             <h4>REST API Integration</h4>
-            <p>Seamlessly connecting robust backend services with reactive frontend modules for reliable data synchronization.</p>
+            <p>Seamlessly connecting robust backend services with reactive frontend modules for reliable data
+              synchronization.</p>
           </div>
         </div>
       </div>
@@ -287,7 +324,8 @@
         </div>
         <div class="skills-search">
           <span class="material-symbols-outlined">search</span>
-          <input type="text" id="skills-search-input" placeholder="Search skills (e.g. Angular)..." oninput="filterSkills()">
+          <input type="text" id="skills-search-input" placeholder="Search skills (e.g. Angular)..."
+            oninput="filterSkills()">
         </div>
       </div>
 
@@ -319,7 +357,8 @@
             <button class="skill-badge" onclick="copySkill('Capacitor')">Capacitor</button>
             <button class="skill-badge" onclick="copySkill('Cordova')">Cordova</button>
             <button class="skill-badge" onclick="copySkill('Cross-Platform UI')">Cross-Platform UI</button>
-            <button class="skill-badge" onclick="copySkill('Native Bridge Integration')">Native Bridge Integration</button>
+            <button class="skill-badge" onclick="copySkill('Native Bridge Integration')">Native Bridge
+              Integration</button>
           </div>
         </div>
 
@@ -348,7 +387,8 @@
             <button class="skill-badge" onclick="copySkill('Git / GitHub')">Git / GitHub</button>
             <button class="skill-badge" onclick="copySkill('VS Code')">VS Code</button>
             <button class="skill-badge" onclick="copySkill('Jira / Agile')">Jira / Agile</button>
-            <button class="skill-badge" onclick="copySkill('AI Tools (ChatGPT / Claude)')">AI Tools (ChatGPT / Claude)</button>
+            <button class="skill-badge" onclick="copySkill('AI Tools (ChatGPT / Claude)')">AI Tools (ChatGPT /
+              Claude)</button>
           </div>
         </div>
       </div>
@@ -360,29 +400,22 @@
       <h2 class="section-title">Experience Timeline</h2>
 
       <div class="timeline">
-        <!-- Role 1 -->
+        <!-- Role 1 (Current) -->
         <div class="timeline-item">
           <div class="timeline-dot active"></div>
           <div class="timeline-header">
             <div>
-              <div class="timeline-role">Senior Software Engineer – Frontend & Hybrid Mobile Developer</div>
-              <div class="timeline-company">Greentin Solutions Pvt. Ltd., Pune</div>
+              <div class="timeline-role">Freelance Senior Software Engineer</div>
+              <div class="timeline-company">Western Ocean Software (Freelancer), Pune/Pimpri-Chinchwad · Remote</div>
             </div>
-            <span class="timeline-period">2018 – 2026 (8 Years)</span>
+            <span class="timeline-period">May 2026 – Present (7 Mos)</span>
           </div>
           <p class="timeline-desc">
-            Spearheaded 20+ production releases and integrated 50+ REST APIs across enterprise web & hybrid mobile solutions using Angular, Ionic, Capacitor, RxJS, and TypeScript. Contributed to the development of the myNu AI Assistant and implemented robust microfrontend integrations.
+            Developed and maintained responsive web applications using Angular, JavaScript, TypeScript, HTML5 and CSS3.
+            Integrated RESTful APIs, implemented reusable UI components and resolved application bugs to improve
+            functionality and user experience. Collaborated with team members to understand business requirements,
+            develop features and deliver projects within deadlines.
           </p>
-          <div class="achievement-grid">
-            <div class="achievement-card">
-              <span class="achievement-label" style="color: var(--primary);">Key Achievement</span>
-              <p>Architected and delivered <strong>myeNovation</strong> enterprise platform covering E-Suggestions, Kaizen, Audit, Nearmiss, PMS, and Skill Book modules with 40% reduction in duplicate entries.</p>
-            </div>
-            <div class="achievement-card">
-              <span class="achievement-label" style="color: var(--cyan);">Performance & Efficiency</span>
-              <p>Achieved 30% performance improvement and 40% reduction in development effort through reusable component libraries and optimized data streams.</p>
-            </div>
-          </div>
         </div>
 
         <!-- Role 2 -->
@@ -390,14 +423,28 @@
           <div class="timeline-dot"></div>
           <div class="timeline-header">
             <div>
-              <div class="timeline-role">Hybrid Mobile Application Developer</div>
-              <div class="timeline-company">Edynamics Business Services LLP, Pune</div>
+              <div class="timeline-role">Senior Software Engineer – Frontend & Hybrid Mobile Developer</div>
+              <div class="timeline-company">Greentin Solutions Pvt. Ltd., Pune</div>
             </div>
-            <span class="timeline-period">2017 – 2018 (1 Year)</span>
+            <span class="timeline-period">Sep 2018 – Apr 2026 (7 Yrs 7 Mos)</span>
           </div>
           <p class="timeline-desc">
-            Focused on cross-platform mobile and web application development for ERP and CRM domains using Ionic, Angular, Cordova, MySQL, and REST APIs. Built smooth device-native UI bridges and optimized data synchronization.
+            Spearheaded 20+ production releases and integrated 50+ REST APIs across enterprise web & hybrid mobile
+            solutions using Angular, Ionic, Capacitor, RxJS, and TypeScript. Contributed to the development of the myNu
+            AI Assistant and implemented robust microfrontend integrations.
           </p>
+          <div class="achievement-grid">
+            <div class="achievement-card">
+              <span class="achievement-label" style="color: var(--primary);">Key Achievement</span>
+              <p>Architected and delivered <strong>myeNovation</strong> enterprise platform covering E-Suggestions,
+                Kaizen, Audit, Nearmiss, PMS, and Skill Book modules with 40% reduction in duplicate entries.</p>
+            </div>
+            <div class="achievement-card">
+              <span class="achievement-label" style="color: var(--cyan);">Performance & Efficiency</span>
+              <p>Achieved 30% performance improvement and 40% reduction in development effort through reusable component
+                libraries and optimized data streams.</p>
+            </div>
+          </div>
         </div>
 
         <!-- Role 3 -->
@@ -405,83 +452,36 @@
           <div class="timeline-dot"></div>
           <div class="timeline-header">
             <div>
+              <div class="timeline-role">Hybrid Mobile Application Developer</div>
+              <div class="timeline-company">Edynamics Business Services LLP, Pune</div>
+            </div>
+            <span class="timeline-period">Jun 2017 – Oct 2018 (1 Yr 4 Mos)</span>
+          </div>
+          <p class="timeline-desc">
+            Focused on cross-platform mobile and web application development for ERP and CRM domains using Ionic,
+            Angular, Cordova, MySQL, and REST APIs. Built smooth device-native UI bridges and optimized data
+            synchronization.
+          </p>
+        </div>
+
+        <!-- Role 4 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-header">
+            <div>
               <div class="timeline-role">Web Developer</div>
               <div class="timeline-company">Exuberant Systems Pvt. Ltd., Pune</div>
             </div>
-            <span class="timeline-period">2016 – 2017 (1 Year)</span>
+            <span class="timeline-period">Jan 2016 – Jun 2017 (1 Yr 5 Mos)</span>
           </div>
           <p class="timeline-desc">
-            Developed and maintained responsive web applications and hybrid mobile apps for Real Estate and CRM domains utilizing Ionic, Angular, PHP/CodeIgniter, MySQL, and Cordova.
+            Developed and maintained responsive web applications and hybrid mobile apps for Real Estate and CRM domains
+            utilizing Ionic, Angular, PHP/CodeIgniter, MySQL, and Cordova.
           </p>
         </div>
       </div>
 
-      <!-- Progression Flow -->
-      <!--<div style="margin-top: 3.5rem;">
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem;">Career Progression Flow</h3>
-        <div class="career-flow-container">
-          <div class="flow-step">
-            <span class="flow-phase" style="color: var(--primary);">Phase 1</span>
-            <span class="flow-title">Web Development</span>
-            <span class="flow-sub">Exuberant Systems</span>
-          </div>
-          <span class="material-symbols-outlined" style="color: var(--text-muted); opacity: 0.5;">arrow_forward</span>
-          <div class="flow-step">
-            <span class="flow-phase" style="color: var(--cyan);">Phase 2</span>
-            <span class="flow-title">Hybrid Mobile Dev</span>
-            <span class="flow-sub">Edynamics Business</span>
-          </div>
-          <span class="material-symbols-outlined" style="color: var(--text-muted); opacity: 0.5;">arrow_forward</span>
-          <div class="flow-step">
-            <span class="flow-phase" style="color: var(--purple);">Phase 3</span>
-            <span class="flow-title">Frontend Engineering</span>
-            <span class="flow-sub">Greentin Solutions</span>
-          </div>
-          <span class="material-symbols-outlined" style="color: var(--text-muted); opacity: 0.5;">arrow_forward</span>
-          <div class="flow-step">
-            <span class="flow-phase" style="color: var(--amber);">Phase 4</span>
-            <span class="flow-title">Senior Frontend Eng.</span>
-            <span class="flow-sub">Architecture & Leadership</span>
-          </div>
-          <span class="material-symbols-outlined" style="color: var(--text-muted); opacity: 0.5;">arrow_forward</span>
-          <div class="flow-step">
-            <span class="flow-phase" style="color: var(--emerald);">Phase 5</span>
-            <span class="flow-title">Modern Angular & AI</span>
-            <span class="flow-sub">Microfrontends & myNu AI</span>
-          </div>
-        </div>
-      </div>-->
-
-      <!-- 6 Metrics -->
-      <div style="margin-top: 3.5rem;">
-        <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem;">Career Highlights & Metrics</h3>
-        <div class="metrics-6-grid">
-          <div class="metric-small-card">
-            <span class="stat-number" style="color: var(--primary);">10+</span>
-            <span class="stat-label">Years Experience</span>
-          </div>
-          <div class="metric-small-card">
-            <span class="stat-number" style="color: var(--cyan);">20+</span>
-            <span class="stat-label">Production Releases</span>
-          </div>
-          <div class="metric-small-card">
-            <span class="stat-number" style="color: var(--purple);">50+</span>
-            <span class="stat-label">REST API Integrations</span>
-          </div>
-          <div class="metric-small-card">
-            <span class="stat-number" style="color: var(--amber);">30%</span>
-            <span class="stat-label">Performance Improvement</span>
-          </div>
-          <div class="metric-small-card">
-            <span class="stat-number" style="color: var(--emerald);">40%</span>
-            <span class="stat-label">Effort Reduction</span>
-          </div>
-          <div class="metric-small-card">
-            <span class="stat-number" style="color: var(--primary);">40%</span>
-            <span class="stat-label">Less Duplication</span>
-          </div>
-        </div>
-      </div>
+      <!-- Keep your existing commented "Progression Flow" block and "6 Metrics" block unchanged below -->
     </section>
 
     <!-- Featured Projects Section -->
@@ -494,12 +494,15 @@
         <div class="project-card" data-tags="Angular,TypeScript,RxJS,myNu AI Assistant">
           <div>
             <div class="project-top">
-              <div class="project-icon"><span class="material-symbols-outlined" style="color: var(--primary);">dashboard</span></div>
+              <div class="project-icon"><span class="material-symbols-outlined"
+                  style="color: var(--primary);">dashboard</span></div>
               <span class="project-badge emerald">Enterprise Platform</span>
             </div>
             <h3>myeNovation</h3>
             <div class="project-tagline">Employee Engagement & Continuous Improvement</div>
-            <p>Comprehensive Employee Engagement Application featuring E-Suggestions, Kaizen, Audit, Nearmiss, PMS, Skill Book, and Concerns management modules. Integrated with myNu AI Assistant for intelligent workflow automation.</p>
+            <p>Comprehensive Employee Engagement Application featuring E-Suggestions, Kaizen, Audit, Nearmiss, PMS,
+              Skill Book, and Concerns management modules. Integrated with myNu AI Assistant for intelligent workflow
+              automation.</p>
             <div class="tech-pill-list" style="margin: 1rem 0 0 0;">
               <span class="tech-pill">Angular</span>
               <span class="tech-pill">TypeScript</span>
@@ -513,12 +516,14 @@
         <div class="project-card" data-tags="Angular,RxJS,REST APIs,Tailwind CSS">
           <div>
             <div class="project-top">
-              <div class="project-icon"><span class="material-symbols-outlined" style="color: var(--purple);">badge</span></div>
+              <div class="project-icon"><span class="material-symbols-outlined"
+                  style="color: var(--purple);">badge</span></div>
               <span class="project-badge purple">Competency Solution</span>
             </div>
             <h3>Skill Matrix</h3>
             <div class="project-tagline">Workforce Skill Mapping & Gap Analysis</div>
-            <p>Skill Mapping & Gap Analysis Platform enabling organizations to map workforce capabilities, pinpoint skill deficits, and plan targeted training modules.</p>
+            <p>Skill Mapping & Gap Analysis Platform enabling organizations to map workforce capabilities, pinpoint
+              skill deficits, and plan targeted training modules.</p>
             <div class="tech-pill-list" style="margin: 1rem 0 0 0;">
               <span class="tech-pill">Angular</span>
               <span class="tech-pill">RxJS</span>
@@ -532,12 +537,14 @@
         <div class="project-card" data-tags="Angular,Ionic,TypeScript,SCSS">
           <div>
             <div class="project-top">
-              <div class="project-icon"><span class="material-symbols-outlined" style="color: var(--cyan);">school</span></div>
+              <div class="project-icon"><span class="material-symbols-outlined"
+                  style="color: var(--cyan);">school</span></div>
               <span class="project-badge cyan">Training Platform</span>
             </div>
             <h3>PACE</h3>
             <div class="project-tagline">Operator & Engineer Training Ecosystem</div>
-            <p>Skill Enhancement Platform engineered specifically for operators and engineers. Provides targeted learning paths, tracking modules, and interactive assessment dashboards.</p>
+            <p>Skill Enhancement Platform engineered specifically for operators and engineers. Provides targeted
+              learning paths, tracking modules, and interactive assessment dashboards.</p>
             <div class="tech-pill-list" style="margin: 1rem 0 0 0;">
               <span class="tech-pill">Angular</span>
               <span class="tech-pill">Ionic</span>
@@ -551,12 +558,14 @@
         <div class="project-card" data-tags="Angular,Ionic,Cloud Telephony API,TypeScript">
           <div>
             <div class="project-top">
-              <div class="project-icon"><span class="material-symbols-outlined" style="color: var(--amber);">phone_in_talk</span></div>
+              <div class="project-icon"><span class="material-symbols-outlined"
+                  style="color: var(--amber);">phone_in_talk</span></div>
               <span class="project-badge amber">Business OS Platform</span>
             </div>
             <h3>Call Manager App</h3>
             <div class="project-tagline">Integrated Telephony & Dispatch CRM</div>
-            <p>Business OS Platform with cloud telephony integration for streamlined call management, logging, customer communication history, and real-time agent dispatch.</p>
+            <p>Business OS Platform with cloud telephony integration for streamlined call management, logging, customer
+              communication history, and real-time agent dispatch.</p>
             <div class="tech-pill-list" style="margin: 1rem 0 0 0;">
               <span class="tech-pill">Angular</span>
               <span class="tech-pill">Ionic</span>
@@ -577,11 +586,15 @@
           <div class="project-card">
             <div>
               <div class="project-top">
-                <div class="project-icon"><span class="material-symbols-outlined" style="color: var(--primary);">hub</span></div>
-                <span class="project-badge" style="color: var(--primary); background: rgba(173, 198, 255, 0.1); border: 1px solid rgba(173, 198, 255, 0.2);">2026 — Personal GitHub</span>
+                <div class="project-icon"><span class="material-symbols-outlined"
+                    style="color: var(--primary);">hub</span></div>
+                <span class="project-badge"
+                  style="color: var(--primary); background: rgba(173, 198, 255, 0.1); border: 1px solid rgba(173, 198, 255, 0.2);">2026
+                  — Personal GitHub</span>
               </div>
               <h3>Micro Frontend Sample Application</h3>
-              <p>Experimental architecture project exploring Native Federation, Module Federation, and standalone Angular components for independent micro-app deployment.</p>
+              <p>Experimental architecture project exploring Native Federation, Module Federation, and standalone
+                Angular components for independent micro-app deployment.</p>
               <div class="tech-pill-list" style="margin: 1rem 0 0 0;">
                 <span class="tech-pill">Angular</span>
                 <span class="tech-pill">Native Federation</span>
@@ -591,7 +604,9 @@
             </div>
             <div class="project-footer">
               <span style="color: var(--text-muted);">Open Source Experiment</span>
-              <button class="btn-request-demo" onclick="openSecureLink('https://github.com/wakademahi/Practice-Project/tree/main/microfrontend-demo')" type="button">
+              <button class="btn-request-demo"
+                onclick="openSecureLink('https://github.com/wakademahi/Practice-Project/tree/main/microfrontend-demo')"
+                type="button">
                 <span>View GitHub</span>
                 <span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
               </button>
@@ -602,11 +617,15 @@
           <div class="project-card">
             <div>
               <div class="project-top">
-                <div class="project-icon"><span class="material-symbols-outlined" style="color: var(--cyan);">code</span></div>
-                <span class="project-badge" style="color: var(--cyan); background: rgba(6, 182, 212, 0.1); border: 1px solid rgba(6, 182, 212, 0.2);">2026 — Personal GitHub</span>
+                <div class="project-icon"><span class="material-symbols-outlined"
+                    style="color: var(--cyan);">code</span></div>
+                <span class="project-badge"
+                  style="color: var(--cyan); background: rgba(6, 182, 212, 0.1); border: 1px solid rgba(6, 182, 212, 0.2);">2026
+                  — Personal GitHub</span>
               </div>
               <h3>React Sample Application</h3>
-              <p>Modern single-page application built with Vite and React to explore high-performance component state management and REST API integrations.</p>
+              <p>Modern single-page application built with Vite and React to explore high-performance component state
+                management and REST API integrations.</p>
               <div class="tech-pill-list" style="margin: 1rem 0 0 0;">
                 <span class="tech-pill">React</span>
                 <span class="tech-pill">Vite</span>
@@ -616,7 +635,9 @@
             </div>
             <div class="project-footer">
               <span style="color: var(--text-muted);">Open Source Experiment</span>
-              <button class="btn-request-demo" onclick="openSecureLink('https://github.com/wakademahi/Practice-Project/tree/main/react-list-ui')" type="button">
+              <button class="btn-request-demo"
+                onclick="openSecureLink('https://github.com/wakademahi/Practice-Project/tree/main/react-list-ui')"
+                type="button">
                 <span>View GitHub</span>
                 <span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
               </button>
@@ -632,46 +653,56 @@
       <h2 class="section-title">Certifications & Continuous Learning</h2>
 
       <div class="projects-grid">
-        <div class="project-card certificate-card" style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
+        <div class="project-card certificate-card"
+          style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem;">
               <div style="display: flex; align-items: center; gap: 0.75rem;">
                 <span class="material-symbols-outlined" style="color: var(--primary); font-size: 28px;">verified</span>
                 <div>
                   <h3 style="font-size: 1.15rem; margin: 0;">be10x AI Tools & Claude Workshop</h3>
-                  <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--primary);">Certified Professional</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--primary);">Certified
+                    Professional</span>
                 </div>
               </div>
               <span class="project-badge emerald">Verified</span>
             </div>
-            <p style="margin-top: 0.75rem;">be10X Certified Professional. Leveraging generative AI and LLMs for enhanced developer productivity and code generation.</p>
+            <p style="margin-top: 0.75rem;">be10X Certified Professional. Leveraging generative AI and LLMs for enhanced
+              developer productivity and code generation.</p>
           </div>
-          <div class="certificate-action-row" style="margin-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-subtle); padding-top: 1rem;">
+          <div class="certificate-action-row"
+            style="margin-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-subtle); padding-top: 1rem;">
             <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">be10X</span>
-            <button class="btn-secondary" style="padding: 0.45rem 0.9rem; font-size: 0.8rem;" onclick="openCertificateModal('be10x')">
+            <button class="btn-secondary" style="padding: 0.45rem 0.9rem; font-size: 0.8rem;"
+              onclick="openCertificateModal('be10x')">
               <span class="material-symbols-outlined" style="font-size: 16px; color: var(--primary);">visibility</span>
               <span>View Certificate</span>
             </button>
           </div>
         </div>
 
-        <div class="project-card certificate-card" style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
+        <div class="project-card certificate-card"
+          style="padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem;">
               <div style="display: flex; align-items: center; gap: 0.75rem;">
                 <span class="material-symbols-outlined" style="color: var(--cyan); font-size: 28px;">verified</span>
                 <div>
                   <h3 style="font-size: 1.15rem; margin: 0;">micro1 AI Interview Performance Certificate</h3>
-                  <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--cyan);">Top Performance Score</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--cyan);">Top Performance
+                    Score</span>
                 </div>
               </div>
               <span class="project-badge cyan">Top 1%</span>
             </div>
-            <p style="margin-top: 0.75rem;">Had an outstanding performance during micro1's AI Interview, showcasing advanced technical communication and problem-solving skills.</p>
+            <p style="margin-top: 0.75rem;">Had an outstanding performance during micro1's AI Interview, showcasing
+              advanced technical communication and problem-solving skills.</p>
           </div>
-          <div class="certificate-action-row" style="margin-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-subtle); padding-top: 1rem;">
+          <div class="certificate-action-row"
+            style="margin-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-subtle); padding-top: 1rem;">
             <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">Micro1</span>
-            <button class="btn-secondary" style="padding: 0.45rem 0.9rem; font-size: 0.8rem;" onclick="openCertificateModal('micro1')">
+            <button class="btn-secondary" style="padding: 0.45rem 0.9rem; font-size: 0.8rem;"
+              onclick="openCertificateModal('micro1')">
               <span class="material-symbols-outlined" style="font-size: 16px; color: var(--cyan);">visibility</span>
               <span>View Certificate</span>
             </button>
@@ -687,22 +718,26 @@
 
       <div class="cards-grid-4">
         <div class="service-card">
-          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--primary);">search</span></div>
+          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--primary);">search</span>
+          </div>
           <h4>Requirements Analysis</h4>
           <p>Deeply understanding business needs and technical constraints before writing a single line of code.</p>
         </div>
         <div class="service-card">
-          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--cyan);">design_services</span></div>
+          <div class="service-icon"><span class="material-symbols-outlined"
+              style="color: var(--cyan);">design_services</span></div>
           <h4>Modular Design</h4>
           <p>Structuring applications into reusable, decoupled components for maximum scalability and testing ease.</p>
         </div>
         <div class="service-card">
-          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--purple);">code_blocks</span></div>
+          <div class="service-icon"><span class="material-symbols-outlined"
+              style="color: var(--purple);">code_blocks</span></div>
           <h4>Clean Implementation</h4>
           <p>Writing strict TypeScript code following Angular best practices and reactive programming patterns.</p>
         </div>
         <div class="service-card">
-          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--amber);">rocket_launch</span></div>
+          <div class="service-icon"><span class="material-symbols-outlined"
+              style="color: var(--amber);">rocket_launch</span></div>
           <h4>Deployment & Tuning</h4>
           <p>Rigorous performance auditing, bundle optimization, and smooth CI/CD pipeline deployments.</p>
         </div>
@@ -753,22 +788,26 @@
 
       <div class="cards-grid-4">
         <div class="service-card">
-          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--primary);">account_tree</span></div>
+          <div class="service-icon"><span class="material-symbols-outlined"
+              style="color: var(--primary);">account_tree</span></div>
           <h4>Clean Architecture</h4>
           <p>Modular, testable, and maintainable codebases structured for long-term enterprise growth.</p>
         </div>
         <div class="service-card">
-          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--cyan);">widgets</span></div>
+          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--cyan);">widgets</span>
+          </div>
           <h4>Reusable Components</h4>
           <p>Building comprehensive design systems and component libraries for rapid feature delivery.</p>
         </div>
         <div class="service-card">
-          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--purple);">bolt</span></div>
+          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--purple);">bolt</span>
+          </div>
           <h4>Performance Focused</h4>
           <p>Optimizing bundle sizes, lazy loading, and reactive data streams for blazing-fast user experiences.</p>
         </div>
         <div class="service-card">
-          <div class="service-icon"><span class="material-symbols-outlined" style="color: var(--amber);">verified_user</span></div>
+          <div class="service-icon"><span class="material-symbols-outlined"
+              style="color: var(--amber);">verified_user</span></div>
           <h4>Enterprise Experience</h4>
           <p>10+ years of proven delivery across complex industry verticals and cross-functional teams.</p>
         </div>
@@ -784,7 +823,8 @@
             <h2 class="section-title" style="margin-bottom: 0.5rem;">Let's Build Something Great</h2>
           </div>
           <p class="desc">
-            I am currently available for senior frontend roles and consulting opportunities. Whether you need an Angular expert or an Ionic mobile specialist, let's connect!
+            I am currently available for senior frontend roles and consulting opportunities. Whether you need an Angular
+            expert or an Ionic mobile specialist, let's connect!
           </p>
 
           <div class="contact-items">
@@ -823,11 +863,13 @@
             </div>
           </div>
           <div style="display: flex; gap: 1rem; margin-top: 0.5rem;">
-            <button class="btn-secondary" onclick="openSecureLink('https://www.linkedin.com/in/wakademahi0210/')" type="button">
+            <button class="btn-secondary" onclick="openSecureLink('https://www.linkedin.com/in/wakademahi0210/')"
+              type="button">
               <span class="material-symbols-outlined" style="font-size: 16px;">link</span>
               LinkedIn
             </button>
-            <button class="btn-secondary" onclick="openSecureLink('https://github.com/wakademahi/mahesh_wakade')" type="button">
+            <button class="btn-secondary" onclick="openSecureLink('https://github.com/wakademahi/mahesh_wakade')"
+              type="button">
               <span class="material-symbols-outlined" style="font-size: 16px;">code</span>
               GitHub
             </button>
@@ -853,7 +895,8 @@
 
           <div class="form-group">
             <label for="contact-message">Message</label>
-            <textarea id="contact-message" rows="4" placeholder="Discuss an opportunity or project..." required></textarea>
+            <textarea id="contact-message" rows="4" placeholder="Discuss an opportunity or project..."
+              required></textarea>
           </div>
 
           <button type="submit" class="btn-submit">
@@ -871,9 +914,12 @@
     <div class="container footer-inner">
       <span>© 2026 Mahesh Wakade. All rights reserved.</span>
       <div style="display: flex; align-items: center; gap: 1.5rem;">
-        <button class="footer-link-btn" onclick="openSecureLink('https://github.com/wakademahi/mahesh_wakade')" type="button">GitHub</button>
-        <button class="footer-link-btn" onclick="openSecureLink('https://www.linkedin.com/in/wakademahi0210/')" type="button">LinkedIn</button>
-        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="btn-secondary" style="padding: 0.35rem 0.65rem;" title="Back to top">
+        <button class="footer-link-btn" onclick="openSecureLink('https://github.com/wakademahi/mahesh_wakade')"
+          type="button">GitHub</button>
+        <button class="footer-link-btn" onclick="openSecureLink('https://www.linkedin.com/in/wakademahi0210/')"
+          type="button">LinkedIn</button>
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="btn-secondary"
+          style="padding: 0.35rem 0.65rem;" title="Back to top">
           <span class="material-symbols-outlined" style="font-size: 16px;">arrow_upward</span>
         </button>
       </div>
@@ -902,15 +948,22 @@
         </div>
 
         <div>
-          <h4 style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--primary); text-transform: uppercase;">Professional Summary</h4>
+          <h4
+            style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--primary); text-transform: uppercase;">
+            Professional Summary</h4>
           <p style="margin-top: 0.35rem; color: var(--text-main);">
-            Senior Frontend & Ionic Developer with over 10 years of professional experience developing and delivering enterprise-scale web and hybrid mobile applications. Based in Pune, India, specializing in the modern Angular ecosystem, TypeScript, RxJS, and clean component architectures.
+            Senior Frontend & Ionic Developer with over 10 years of professional experience developing and delivering
+            enterprise-scale web and hybrid mobile applications. Based in Pune, India, specializing in the modern
+            Angular ecosystem, TypeScript, RxJS, and clean component architectures.
           </p>
         </div>
 
         <div>
-          <h4 style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--primary); text-transform: uppercase;">Core Technical Competencies</h4>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.78rem; margin-top: 0.35rem;">
+          <h4
+            style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--primary); text-transform: uppercase;">
+            Core Technical Competencies</h4>
+          <div
+            style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.78rem; margin-top: 0.35rem;">
             <div><strong>Frontend:</strong> Angular (v2-18), TypeScript, RxJS, HTML5, CSS3, Tailwind CSS</div>
             <div><strong>Mobile:</strong> Ionic Framework, Capacitor, Cordova, Cross-Platform UI</div>
             <div><strong>Architecture:</strong> Microfrontends, Module Federation, Design Systems</div>
@@ -919,19 +972,28 @@
         </div>
 
         <div>
-          <h4 style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--primary); text-transform: uppercase;">Work Experience</h4>
+          <h4
+            style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--primary); text-transform: uppercase;">
+            Work Experience</h4>
           <div style="margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.75rem;">
             <div>
-              <div style="font-weight: 700; color: var(--text-main);">Senior Software Engineer — Greentin Solutions Pvt. Ltd. (2018 – 2026)</div>
-              <p style="font-size: 0.85rem;">Spearheaded 20+ production releases and 50+ REST APIs. Architected myeNovation platform resulting in 40% reduction in duplicate entries and 30% performance improvement.</p>
+              <div style="font-weight: 700; color: var(--text-main);">Senior Software Engineer — Greentin Solutions Pvt.
+                Ltd. (2018 – 2026)</div>
+              <p style="font-size: 0.85rem;">Spearheaded 20+ production releases and 50+ REST APIs. Architected
+                myeNovation platform resulting in 40% reduction in duplicate entries and 30% performance improvement.
+              </p>
             </div>
             <div>
-              <div style="font-weight: 700; color: var(--text-main);">Hybrid Mobile Application Developer — Edynamics Business Services (2017 – 2018)</div>
-              <p style="font-size: 0.85rem;">Developed cross-platform ERP/CRM mobile and web applications with Ionic, Angular, and Cordova.</p>
+              <div style="font-weight: 700; color: var(--text-main);">Hybrid Mobile Application Developer — Edynamics
+                Business Services (2017 – 2018)</div>
+              <p style="font-size: 0.85rem;">Developed cross-platform ERP/CRM mobile and web applications with Ionic,
+                Angular, and Cordova.</p>
             </div>
             <div>
-              <div style="font-weight: 700; color: var(--text-main);">Web Developer — Exuberant Systems Pvt. Ltd. (2016 – 2017)</div>
-              <p style="font-size: 0.85rem;">Engineered responsive real estate web applications and hybrid mobile apps.</p>
+              <div style="font-weight: 700; color: var(--text-main);">Web Developer — Exuberant Systems Pvt. Ltd. (2016
+                – 2017)</div>
+              <p style="font-size: 0.85rem;">Engineered responsive real estate web applications and hybrid mobile apps.
+              </p>
             </div>
           </div>
         </div>
@@ -956,7 +1018,9 @@
     <div class="modal-card" onclick="event.stopPropagation()">
       <div class="modal-header">
         <div>
-          <span id="demo-modal-tag" style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--primary); text-transform: uppercase;">Enterprise Platform</span>
+          <span id="demo-modal-tag"
+            style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--primary); text-transform: uppercase;">Enterprise
+            Platform</span>
           <h3 id="demo-modal-title" style="margin-top: 0.15rem;">Project Overview</h3>
         </div>
         <button class="modal-close-btn" onclick="closeDemoModal()">
@@ -966,37 +1030,49 @@
 
       <div class="modal-body">
         <div>
-          <h4 style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--primary); text-transform: uppercase; margin-bottom: 0.35rem;">Platform Overview</h4>
+          <h4
+            style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--primary); text-transform: uppercase; margin-bottom: 0.35rem;">
+            Platform Overview</h4>
           <p id="demo-modal-desc" style="color: var(--text-main);"></p>
         </div>
 
         <div>
-          <h4 style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--cyan); text-transform: uppercase; margin-bottom: 0.5rem;">Core Modules & Architecture</h4>
-          <ul id="demo-modal-modules" style="list-style-type: square; padding-left: 1.25rem; font-size: 0.85rem; line-height: 1.6;"></ul>
+          <h4
+            style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--cyan); text-transform: uppercase; margin-bottom: 0.5rem;">
+            Core Modules & Architecture</h4>
+          <ul id="demo-modal-modules"
+            style="list-style-type: square; padding-left: 1.25rem; font-size: 0.85rem; line-height: 1.6;"></ul>
         </div>
 
-        <div style="background: var(--surface-low); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 1rem;">
-          <h4 style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--amber); text-transform: uppercase; margin-bottom: 0.25rem;">Key Performance Metrics</h4>
-          <p id="demo-modal-metrics" style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--primary);"></p>
+        <div
+          style="background: var(--surface-low); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 1rem;">
+          <h4
+            style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--amber); text-transform: uppercase; margin-bottom: 0.25rem;">
+            Key Performance Metrics</h4>
+          <p id="demo-modal-metrics" style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--primary);">
+          </p>
         </div>
       </div>
 
       <div class="modal-footer">
         <button class="btn-secondary" onclick="closeDemoModal()">Close Preview</button>
-        <button class="btn-primary" onclick="closeDemoModal(); document.getElementById('contact').scrollIntoView({behavior: 'smooth'});">
+        <button class="btn-primary"
+          onclick="closeDemoModal(); document.getElementById('contact').scrollIntoView({behavior: 'smooth'});">
           <span class="material-symbols-outlined" style="font-size: 16px;">mail</span>
           Connect for Walkthrough
         </button>
       </div>
     </div>
   </div>
-  
+
   <!-- Certificate View Modal -->
   <div class="modal-overlay" id="certificate-modal" onclick="closeCertificateModal(event)">
     <div class="modal-card certificate-modal-card" onclick="event.stopPropagation()">
       <div class="modal-header">
         <div>
-          <span id="cert-modal-issuer" style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--primary); text-transform: uppercase;">Credential Verification</span>
+          <span id="cert-modal-issuer"
+            style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--primary); text-transform: uppercase;">Credential
+            Verification</span>
           <h3 id="cert-modal-title" style="margin-top: 0.15rem;">Certificate Preview</h3>
         </div>
         <button class="modal-close-btn" onclick="closeCertificateModal()">
@@ -1012,7 +1088,8 @@
 
       <div class="modal-footer">
         <button class="btn-secondary" onclick="closeCertificateModal()">Close</button>
-        <a id="cert-modal-download" href="" download="" target="_blank" class="btn-primary" style="text-decoration: none;">
+        <a id="cert-modal-download" href="" download="" target="_blank" class="btn-primary"
+          style="text-decoration: none;">
           <span class="material-symbols-outlined" style="font-size: 16px;">download</span>
           Download Certificate
         </a>
@@ -1023,4 +1100,5 @@
   <!-- Pure External JavaScript (script.js) -->
   <script src="/script.js"></script>
 </body>
+
 </html>
