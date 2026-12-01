@@ -394,7 +394,7 @@ async function openCertificateModal(key) {
 
   if (titleEl) titleEl.textContent = data.title;
   if (issuerEl) issuerEl.textContent = data.issuer;
-  if (imgEl) { 
+  if (imgEl) {
     const blobUrl = await resolveVirtualBlob(key);
     imgEl.src = blobUrl;
     imgEl.alt = data.title;
@@ -447,3 +447,32 @@ function handleContactSubmit(e) {
   }
   e.target.reset();
 }
+function formatDuration(start, end = new Date()) {
+  let months =
+    (end.getFullYear() - start.getFullYear()) * 12 +
+    (end.getMonth() - start.getMonth());
+  if (end.getDate() < start.getDate()) months--;
+  months = Math.max(months, 0);
+
+  const yrs = Math.floor(months / 12);
+  const mos = months % 12;
+
+  const parts = [];
+  if (yrs) parts.push(`${yrs} ${yrs === 1 ? 'Yr' : 'Yrs'}`);
+  if (mos || !yrs) parts.push(`${mos} ${mos === 1 ? 'Mo' : 'Mos'}`);
+  return parts.join(' ');
+}
+
+const fmt = (d) =>
+  d.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+
+function formatRange(startISO, endISO) {
+  const start = new Date(startISO);
+  const end = endISO ? new Date(endISO) : null;
+  return `${fmt(start)} - ${end ? fmt(end) : 'Present'} (${formatDuration(start, end || new Date())})`;
+}
+
+// Runs for every badge on the page
+document.querySelectorAll('.timeline-period').forEach((el) => {
+  el.textContent = formatRange(el.dataset.start, el.dataset.end);
+});
